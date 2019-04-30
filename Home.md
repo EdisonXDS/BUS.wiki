@@ -7,7 +7,9 @@ Dance floor is made of 9 panels and each panel has 9 RGB LED. In addition, each 
 **Total cost:** 
 
 FPGA-$45
+
 Calbe-$10
+
 Shift Register-$0.49/pics - total is $4.5
 
 Total is $59.5
